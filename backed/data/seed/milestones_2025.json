@@ -1,0 +1,82 @@
+[
+  {
+    "title": "DeepSeek R1 Released",
+    "date": "2025-01-20",
+    "source": "deepseek",
+    "trunk": "llm",
+    "importance": 9.5,
+    "milestone_level": "S"
+  },
+  {
+    "title": "GPT-4.5 / Orion Preview",
+    "date": "2025-03-15",
+    "source": "openai",
+    "trunk": "llm",
+    "importance": 9.0,
+    "milestone_level": "S"
+  },
+  {
+    "title": "Claude 4 Opus Released",
+    "date": "2025-06-01",
+    "source": "anthropic",
+    "trunk": "llm",
+    "importance": 9.0,
+    "milestone_level": "S"
+  },
+  {
+    "title": "Llama 4 Maverick Released",
+    "date": "2025-04-05",
+    "source": "meta",
+    "trunk": "llm",
+    "importance": 8.5,
+    "milestone_level": "A"
+  },
+  {
+    "title": "Gemini 2.5 Pro Released",
+    "date": "2025-03-25",
+    "source": "google",
+    "trunk": "llm",
+    "importance": 9.0,
+    "milestone_level": "S"
+  },
+  {
+    "title": "NVIDIA B300 (Blackwell Ultra)",
+    "date": "2025-03-18",
+    "source": "nvidia",
+    "trunk": "hardware",
+    "importance": 9.0,
+    "milestone_level": "S"
+  },
+  {
+    "title": "NVIDIA Rubin Architecture",
+    "date": "2025-06-15",
+    "source": "nvidia",
+    "trunk": "hardware",
+    "importance": 9.0,
+    "milestone_level": "S"
+  },
+  {
+    "title": "Manus AI Agent Platform",
+    "date": "2025-03-06",
+    "source": "manus",
+    "trunk": "agent",
+    "importance": 8.0,
+    "milestone_level": "A"
+  },
+  {
+    "title": "A2A Protocol Announced",
+    "date": "2025-04-09",
+    "source": "google",
+    "trunk": "agent",
+    "importance": 8.5,
+    "milestone_level": "A"
+  },
+  {
+    "title": "MCP Protocol Standard",
+    "date": "2025-03-26",
+    "source": "anthropic",
+    "trunk": "agent",
+    "importance": 8.5,
+    "milestone_level": "A"
+  }
+]

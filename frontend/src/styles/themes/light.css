@@ -1,0 +1,67 @@
+:root[data-theme='light'] {
+  color-scheme: light;
+
+  --trunk-text-color: #4a90d9;
+  --trunk-text-fill: rgba(74, 144, 217, 0.2);
+  --trunk-text-glow: rgba(74, 144, 217, 0.28);
+  --trunk-image-color: #9b6fd4;
+  --trunk-image-fill: rgba(155, 111, 212, 0.2);
+  --trunk-image-glow: rgba(155, 111, 212, 0.28);
+  --trunk-video-color: #e8873a;
+  --trunk-video-fill: rgba(232, 135, 58, 0.2);
+  --trunk-video-glow: rgba(232, 135, 58, 0.28);
+  --trunk-other-color: #4cc97a;
+  --trunk-other-fill: rgba(76, 201, 122, 0.2);
+  --trunk-other-glow: rgba(76, 201, 122, 0.28);
+
+  --bg-base: #e9ede8;
+  --bg-surface: rgba(240, 244, 239, 0.9);
+  --bg-elevated: rgba(221, 229, 223, 0.94);
+  --bg-glass: rgba(239, 243, 238, 0.76);
+  --bg-glass-strong: rgba(235, 241, 236, 0.92);
+  --bg-chip: #1e293b;
+  --bg-chip-hover: #334155;
+
+  --text-primary: #173429;
+  --text-secondary: #3d5e50;
+  --text-muted: #687a71;
+  --text-inverse: #f5f7f3;
+
+  --color-primary-100: #dce7df;
+  --color-primary-300: #9db7a6;
+  --color-primary-400: #789b84;
+  --color-primary-500: #527d62;
+  --color-primary-600: #40684f;
+  --color-primary-700: #31523e;
+  --color-primary-900: #20392b;
+  --color-sacred-gold: #9a762c;
+  --color-sacred-glow: rgba(154, 118, 44, 0.2);
+
+  --panel-border: rgba(55, 83, 70, 0.22);
+  --panel-highlight: rgba(255, 255, 252, 0.58);
+  --trunk-fill: rgba(236, 241, 236, 0.72);
+  --trunk-border: rgba(64, 104, 79, 0.28);
+  --trunk-glow: 0 14px 44px rgba(45, 68, 56, 0.1);
+  --shadow-soft: 0 18px 48px rgba(45, 68, 56, 0.12);
+  --shadow-glow: 0 0 38px rgba(82, 125, 98, 0.1);
+  --focus-ring: rgba(64, 104, 79, 0.58);
+  --badge-gold-text: #7a5510;
+  --badge-green-text: #176b45;
+
+  --scene-bg-top: #f7f9f5;
+  --scene-bg-bottom: #dce3de;
+  --scene-fog-color: #e9ede8;
+  --grid-color: rgba(55, 83, 70, 0.07);
+  --overlay-scrim: rgba(233, 237, 232, 0.68);
+
+  --scene-label-bg: rgba(244, 247, 242, 0.94);
+  --scene-label-border: rgba(55, 83, 70, 0.25);
+  --scene-label-text: #173429;
+  --scene-label-shadow: 0 8px 20px rgba(45, 68, 56, 0.16);
+  --scene-card-bg: rgba(239, 244, 239, 0.96);
+  --scene-card-border: rgba(55, 83, 70, 0.28);
+  --scene-card-text: #173429;
+  --scene-card-secondary: rgba(61, 94, 80, 0.8);
+  --scene-card-muted: rgba(104, 122, 113, 0.72);
+  --scene-card-shadow: 0 20px 50px rgba(45, 68, 56, 0.2);
+}

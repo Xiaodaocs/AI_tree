@@ -1,0 +1,74 @@
+[
+  {
+    "title": "GPT-4 Released",
+    "date": "2023-03-14",
+    "source": "openai",
+    "trunk": "llm",
+    "importance": 9.5,
+    "milestone_level": "S"
+  },
+  {
+    "title": "Claude 2 Released",
+    "date": "2023-07-11",
+    "source": "anthropic",
+    "trunk": "llm",
+    "importance": 8.0,
+    "milestone_level": "A"
+  },
+  {
+    "title": "Llama 2 Open Source Release",
+    "date": "2023-07-18",
+    "source": "meta",
+    "trunk": "llm",
+    "importance": 9.0,
+    "milestone_level": "S"
+  },
+  {
+    "title": "GPT-4 Turbo with 128K Context",
+    "date": "2023-11-06",
+    "source": "openai",
+    "trunk": "llm",
+    "importance": 9.0,
+    "milestone_level": "S"
+  },
+  {
+    "title": "Gemini 1.0 Released",
+    "date": "2023-12-06",
+    "source": "google",
+    "trunk": "llm",
+    "importance": 9.0,
+    "milestone_level": "S"
+  },
+  {
+    "title": "Mixtral 8x7B MoE Model",
+    "date": "2023-12-11",
+    "source": "mistral",
+    "trunk": "llm",
+    "importance": 8.0,
+    "milestone_level": "A"
+  },
+  {
+    "title": "NVIDIA H100 General Availability",
+    "date": "2023-09-01",
+    "source": "nvidia",
+    "trunk": "hardware",
+    "importance": 9.0,
+    "milestone_level": "S"
+  },
+  {
+    "title": "ChatGPT Enterprise Launch",
+    "date": "2023-08-28",
+    "source": "openai",
+    "trunk": "product",
+    "importance": 8.0,
+    "milestone_level": "A"
+  },
+  {
+    "title": "AutoGPT Becomes #1 GitHub Repo",
+    "date": "2023-04-10",
+    "source": "github",
+    "trunk": "agent",
+    "importance": 8.5,
+    "milestone_level": "A"
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "title": "Claude 3 Opus Released",
+    "date": "2024-03-04",
+    "source": "anthropic",
+    "trunk": "llm",
+    "importance": 9.0,
+    "milestone_level": "S"
+  },
+  {
+    "title": "GPT-4o Multimodal Launch",
+    "date": "2024-05-13",
+    "source": "openai",
+    "trunk": "llm",
+    "importance": 9.5,
+    "milestone_level": "S"
+  },
+  {
+    "title": "Llama 3 8B & 70B Released",
+    "date": "2024-04-18",
+    "source": "meta",
+    "trunk": "llm",
+    "importance": 9.0,
+    "milestone_level": "S"
+  },
+  {
+    "title": "Llama 3.1 405B Frontier Model",
+    "date": "2024-07-23",
+    "source": "meta",
+    "trunk": "llm",
+    "importance": 9.5,
+    "milestone_level": "S"
+  },
+  {
+    "title": "Gemini 1.5 Pro 1M Context",
+    "date": "2024-02-15",
+    "source": "google",
+    "trunk": "llm",
+    "importance": 9.0,
+    "milestone_level": "S"
+  },
+  {
+    "title": "Claude 3.5 Sonnet Released",
+    "date": "2024-06-20",
+    "source": "anthropic",
+    "trunk": "llm",
+    "importance": 8.5,
+    "milestone_level": "A"
+  },
+  {
+    "title": "NVIDIA B200 Blackwell Announced",
+    "date": "2024-03-18",
+    "source": "nvidia",
+    "trunk": "hardware",
+    "importance": 9.5,
+    "milestone_level": "S"
+  },
+  {
+    "title": "Devin AI Software Engineer",
+    "date": "2024-03-12",
+    "source": "cognition",
+    "trunk": "agent",
+    "importance": 8.5,
+    "milestone_level": "A"
+  },
+  {
+    "title": "OpenAI o1 Reasoning Model",
+    "date": "2024-09-12",
+    "source": "openai",
+    "trunk": "llm",
+    "importance": 9.0,
+    "milestone_level": "S"
+  }
+]
